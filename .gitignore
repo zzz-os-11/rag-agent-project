@@ -1,0 +1,46 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Environment variables - 不要泄漏 API Key！
+.env
+
+# Vector store persistence
+chroma_db/
+
+# Extracted & uploaded images
+data/extracted_images/
+
+# Model cache (large, downloaded on demand)
+~/.cache/huggingface/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temp files (generator scripts)
+fix_*.py
+_patch.py
+_gen*.py
+
+# Generated scripts
+_multimodal.py
+_update_ui.py
+_gen*.py
+_memory*.py
+_fix*.py
+
